@@ -1,0 +1,10 @@
+openai>=1.0.0
+chromadb
+pypdf
+python-dotenv
+rank-bm25
+sentence-transformers
+numpy
+tqdm
+azure-identity
+azure-ai-projects
